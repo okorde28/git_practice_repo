@@ -1,0 +1,42 @@
+  307  git init
+  308  git config --globle user.email "okorde28@gmail.com"
+  309  git config --global user.email "okorde28@gmail.com"
+  310  git config --global user.name "okorde28"
+  311  git init
+  312  git status
+  313  git add
+  314  git status
+  315  git .add
+  316  git --help
+  317  git add .
+  318  git status
+  319  git commit -m "first commit"
+  320  ls
+  321  git remote add origin https://github.com/okorde28/learn_git_workshop.git
+  322  git push origin master
+  323  git push origin master
+  324  git add .
+  325  git status
+  326  git push origin master
+  327  git commit -m "second commit"
+  328  git push origin master
+  329  git fetch "https://github.com/okorde28/learn_git_workshop.git/"
+  330  git add
+  331  git commit -m "third commit"
+  332  git add .
+  333  git commit -m "third commit"
+  334  git push origin master
+  335  vi omkar.txt
+  336  echo " Keep your face always toward the sunshine, and shadows will fall behind you " >xyz.txt
+  337  git add xyz.txt
+  338  git add .xyz.txt
+  339  git add xyz.txt
+  340  git commit -m "new file added"
+  341  git push origin master
+  342  git add omkar.txt
+  343  git add omkar.txt
+  344  git commit -m "1 more file added"
+  345  git push origin master
+  346  git fetch https://github.com/okorde28/omkar_clone_repo.git
+  347   348  git log
+  349  git show head
