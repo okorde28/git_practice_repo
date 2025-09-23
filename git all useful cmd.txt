@@ -15,3 +15,17 @@ git fetch https://github.com/okorde28/omkar_clone_repo.git
 git log
 git show head
 
+# make a new branch 
+  git branch <name of branch>
+
+# check all available branch
+  git branch
+
+# switching to another branch 
+  git branch <branch name>
+
+# make a new branh and directly switching to it
+  git checkout-b <branch name>
+
+# deleting a branch
+  git branch -d <branch name>
