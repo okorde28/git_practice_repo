@@ -1,1 +1,2 @@
 REmote location = github
+local & central = our terminal as well as laptop
