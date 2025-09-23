@@ -29,3 +29,5 @@ git show head
 
 # deleting a branch
   git branch -d <branch name>
+
+# git merge
