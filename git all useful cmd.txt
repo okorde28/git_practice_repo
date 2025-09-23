@@ -1,25 +1,17 @@
-  git init
-  git config --globle user.email "okorde28@gmail.com"
-  git config --global user.name "okorde28"
-  git status
-  git add  
-  git commit -m "first commit"
-  git remote add origin <repo url>
-  git push origin master
-  git status    
-  git push origin master
-  git commit -m "second commit" 
-  git fetch "https://github.com/okorde28/learn_git_workshop.git/"
-  git add .
-  vi omkar.txt
-  echo " Keep your face always toward the sunshine, and shadows will fall behind you " >xyz.txt
-  git add <file name>
-  git commit -m "new file added"
-  git push origin master
-  git add omkar.txt
-  git add omkar.txt
-  git commit -m "1 more file added"
-  git push origin master
-  git fetch https://github.com/okorde28/omkar_clone_repo.git
-  git log
-  git show head
+#git cmd to add central to remote 
+git init
+git config --globle user.email "okorde28@gmail.com"
+git config --global user.name "okorde28"
+git status
+git add *
+git add .
+git add omkar.txt
+git commit -m "first commit"
+git remote add origin <repo url>
+git push origin master
+
+
+git fetch https://github.com/okorde28/omkar_clone_repo.git
+git log
+git show head
+
